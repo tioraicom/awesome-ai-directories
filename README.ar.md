@@ -76,7 +76,7 @@
 
 | الدليل | المجال | Submission | Pricing |
 |---|---|---|---|
-| **[BotsTest](https://botstest.com/)** | موارد للروبوتات والذكاء الاصطناعي المتجسّد تشمل العتاد والبرمجيات والنماذج ومجموعات البيانات | Curated | Free/Paid |
+| **[BotsTest](https://botstest.com/)** | موارد للروبوتات والذكاء الاصطناعي المتجسّد تشمل العتاد والبرمجيات والنماذج ومجموعات البيانات. | Curated | Free/Paid |
 | **[Capterra](https://www.capterra.com/)** | مراجعات برمجيات الأعمال | Curated | Free/Paid |
 | **[Crunchbase](https://www.crunchbase.com/)** | بيانات الشركات والتمويل | Open | Free/Paid |
 | **[G2](https://www.g2.com/)** | مراجعات برمجيات الأعمال | Curated | Free/Paid |

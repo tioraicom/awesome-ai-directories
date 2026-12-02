@@ -77,7 +77,7 @@ Broader catalogues where an AI product is one kind of listing among many.
 
 | Directory | Focus | Submission | Pricing |
 |---|---|---|---|
-| **[BotsTest](https://botstest.com/)** | Robotics and embodied AI resources spanning hardware, software, models, and datasets | Curated | Free/Paid |
+| **[BotsTest](https://botstest.com/)** | Robotics and embodied AI resources spanning hardware, software, models, and datasets. | Curated | Free/Paid |
 | **[Capterra](https://www.capterra.com/)** | Business software reviews | Curated | Free/Paid |
 | **[Crunchbase](https://www.crunchbase.com/)** | Company and funding data | Open | Free/Paid |
 | **[G2](https://www.g2.com/)** | Business software reviews | Curated | Free/Paid |
