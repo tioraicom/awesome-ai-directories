@@ -5,7 +5,7 @@
 > قائمة منتقاة لأدلة الذكاء الاصطناعي ومواقع اكتشاف المنتجات ومنصات الإطلاق وأماكن التقديم.
 
 <!-- counts:start -->
-![Directories](https://img.shields.io/badge/directories-38-informational)
+![Directories](https://img.shields.io/badge/directories-39-informational)
 ![Categories](https://img.shields.io/badge/categories-5-informational)
 <!-- counts:end -->
 ![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen)
@@ -76,6 +76,7 @@
 
 | الدليل | المجال | Submission | Pricing |
 |---|---|---|---|
+| **[BotsTest](https://botstest.com/)** | موارد للروبوتات والذكاء الاصطناعي المتجسّد تشمل العتاد والبرمجيات والنماذج ومجموعات البيانات | Curated | Free/Paid |
 | **[Capterra](https://www.capterra.com/)** | مراجعات برمجيات الأعمال | Curated | Free/Paid |
 | **[Crunchbase](https://www.crunchbase.com/)** | بيانات الشركات والتمويل | Open | Free/Paid |
 | **[G2](https://www.g2.com/)** | مراجعات برمجيات الأعمال | Curated | Free/Paid |

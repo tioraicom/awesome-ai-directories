@@ -5,7 +5,7 @@
 > A curated list of AI directories, product discovery sites, launch platforms, and submission resources.
 
 <!-- counts:start -->
-![Directories](https://img.shields.io/badge/directories-38-informational)
+![Directories](https://img.shields.io/badge/directories-39-informational)
 ![Categories](https://img.shields.io/badge/categories-5-informational)
 <!-- counts:end -->
 ![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen)
@@ -77,6 +77,7 @@ Broader catalogues where an AI product is one kind of listing among many.
 
 | Directory | Focus | Submission | Pricing |
 |---|---|---|---|
+| **[BotsTest](https://botstest.com/)** | Robotics and embodied AI resources spanning hardware, software, models, and datasets | Curated | Free/Paid |
 | **[Capterra](https://www.capterra.com/)** | Business software reviews | Curated | Free/Paid |
 | **[Crunchbase](https://www.crunchbase.com/)** | Company and funding data | Open | Free/Paid |
 | **[G2](https://www.g2.com/)** | Business software reviews | Curated | Free/Paid |
