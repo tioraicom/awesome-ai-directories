@@ -69,6 +69,7 @@ Where a product is announced on a specific day and competes for attention.
 | **[Launching Next](https://www.launchingnext.com/)** | New startups | Open | Free/Paid |
 | **[Peerlist](https://peerlist.io/scroll)** | Maker launches | Open | Free |
 | **[Product Hunt](https://www.producthunt.com/)** | Daily product launches | Open | Free |
+| **[RadarMakers](https://radarmakers.com/)** | Indie maker launches | Curated | Free |
 | **[Uneed](https://www.uneed.best/)** | Daily product launches | Open | Free/Paid |
 
 ## Startup and product directories
