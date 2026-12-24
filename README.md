@@ -55,6 +55,7 @@ Directories whose main catalogue is AI products across every category.
 | **[Insidr AI](https://www.insidr.ai/)** | General AI tools | Unknown | Unknown |
 | **[TAAFT](https://theresanaiforthat.com/)** | AI tools by task | Open | Free/Paid |
 | **[TiorAI](https://tiorai.com/)** | AI tools, comparisons, alternatives | Curated | Free |
+| **[Tool Directory AI](https://tooldirectoryai.com/)** | General AI tools and agent skills | Curated | Free/Paid |
 | **[Toolify](https://www.toolify.ai/)** | General AI tools | Open | Free/Paid |
 | **[Topai.tools](https://topai.tools/)** | General AI tools | Open | Free/Paid |
 
