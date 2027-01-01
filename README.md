@@ -82,6 +82,7 @@ Broader catalogues where an AI product is one kind of listing among many.
 | **[G2](https://www.g2.com/)** | Business software reviews | Curated | Free/Paid |
 | **[Indie Hackers](https://www.indiehackers.com/products)** | Bootstrapped products | Open | Free |
 | **[SaaSHub](https://www.saashub.com/)** | Software alternatives | Open | Free/Paid |
+| **[AffiliList](https://www.affililist.com/submit)** | SaaS / Affiliate | SaaS Affiliate Directory | Paid ($39 one-time) |
 | **[Slashdot](https://slashdot.org/software/)** | Business software | Open | Free/Paid |
 | **[SourceForge](https://sourceforge.net/software/)** | Software listings and reviews | Open | Free/Paid |
 | **[Startup Stash](https://startupstash.com/)** | Startup resources | Open | Free/Paid |
